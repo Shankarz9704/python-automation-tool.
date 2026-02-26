@@ -1,0 +1,5 @@
+id,name,salary,department,processed
+1,Alice,50000,HR,True
+2,Bob,,Engineering,True
+3,Charlie,60000,Marketing,True
+,,,,True
